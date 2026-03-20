@@ -17,25 +17,25 @@
     <!-- Phosphor Icons -->
     <script src="https://unpkg.com/@phosphor-icons/web"></script>
     <!-- CSS -->
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 
 <body>
     <!-- Header / Navbar -->
     <header class="header" id="header">
         <div class="container container--header">
-            <a href="#" class="logo">
+            <a href="index.html" class="logo">
                 <div class="logo-icon"><i class="ph-fill ph-student"></i></div>
                 <span class="logo-text">CE<span>CO</span></span>
             </a>
 
             <nav class="nav" id="nav-menu">
                 <ul class="nav-list">
-                    <li><a href="#inicio" class="nav-link">Inicio</a></li>
-                    <li><a href="#programas" class="nav-link">Programas</a></li>
-                    <li><a href="#beneficios" class="nav-link">Cursos</a></li>
-                    <li><a href="#testimonios" class="nav-link">Admisiones</a></li>
-                    <li><a href="#verificar_diploma" class="nav-link">Verificar diploma</a></li>
+                    <li><a href="index.html" class="nav-link">Inicio</a></li>
+                    <li><a href="pages/programas.html" class="nav-link">Programas</a></li>
+                    <li><a href="pages/cursos.html" class="nav-link">Cursos</a></li>
+                    <li><a href="pages/admisiones.html" class="nav-link">Admisiones</a></li>
+                    <li><a href="pages/verificar.html" class="nav-link">Verificar diploma</a></li>
                 </ul>
             </nav>
 
@@ -54,6 +54,7 @@
     <main>
         <!-- Hero Section -->
         <section id="inicio" class="hero">
+            <canvas id="ai-canvas" class="ai-bg"></canvas>
             <div class="container container--hero">
                 <div class="hero-content fade-in">
                     <div class="badge">Institución Acreditada en Colombia</div>
@@ -63,7 +64,7 @@
                         proyectos reales, docentes expertos y plataforma moderna.
                     </p>
                     <div class="hero-buttons">
-                        <a href="#programas" class="btn btn--primary">
+                        <a href="pages/programas.html" class="btn btn--primary">
                             Ver programas <i class="ph ph-arrow-right"></i>
                         </a>
                         <a href="#contacto" class="btn btn--secondary">
@@ -292,7 +293,7 @@
     <footer class="footer">
         <div class="container footer-container">
             <div class="footer-col footer-brand">
-                <a href="#" class="logo text-white">
+                <a href="index.html" class="logo text-white">
                     <div class="logo-icon"><i class="ph-fill ph-student"></i></div>
                     <span class="logo-text"><span>CECO</span></span>
                 </a>
@@ -320,7 +321,7 @@
                 <h4>La Institución</h4>
                 <ul>
                     <li><a href="#">Nosotros</a></li>
-                    <li><a href="#beneficios">Beneficios</a></li>
+                    <li><a href="pages/cursos.html">Beneficios</a></li>
                     <li><a href="#">Campus Virtual</a></li>
                     <li><a href="#">Proyección Laboral</a></li>
                 </ul>
@@ -347,7 +348,7 @@
     </footer>
 
     <!-- JS Scripts -->
-    <script src="script.js"></script>
+    <script src="js/script.js"></script>
 </body>
 
 </html>

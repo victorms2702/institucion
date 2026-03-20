@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admisiones | CECO Colombia</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body class="page-internal">
+    
+    <!-- Header / Navbar -->
+    <header class="header" id="header">
+        <div class="container container--header">
+            <a href="../index.html" class="logo">
+                <div class="logo-icon"><i class="ph-fill ph-student"></i></div>
+                <span class="logo-text">CE<span>CO</span></span>
+            </a>
+            <nav class="nav" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="../index.html" class="nav-link">Inicio</a></li>
+                    <li><a href="programas.html" class="nav-link">Programas</a></li>
+                    <li><a href="cursos.html" class="nav-link">Cursos</a></li>
+                    <li><a href="admisiones.html" class="nav-link">Admisiones</a></li>
+                    <li><a href="verificar.html" class="nav-link">Verificar diploma</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="#campus" class="btn btn--outline btn--icon">
+                    <i class="ph ph-desktop"></i>
+                    <span>Campus Virtual</span>
+                </a>
+                <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú">
+                    <i class="ph ph-list"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        
+        <section class="section-padding" style="padding-top: 8rem;">
+            <div class="container">
+                <div class="grid-form-container">
+                    <div class="info-side fade-in">
+                        <h1 class="section-title">Proceso de Admisión</h1>
+                        <p class="section-subtitle">Da el primer paso hacia tu futuro profesional. Requisitos:</p>
+                        <ul class="benefits-list">
+                            <li class="benefit-item"><div class="b-icon"><i class="ph ph-identification-card"></i></div><div class="b-text"><h4>Documento</h4><p>Fotocopia ampliada 150%.</p></div></li>
+                            <li class="benefit-item"><div class="b-icon"><i class="ph ph-graduation-cap"></i></div><div class="b-text"><h4>Diploma</h4><p>Acta o diploma de bachiller.</p></div></li>
+                            <li class="benefit-item"><div class="b-icon"><i class="ph ph-heartbeat"></i></div><div class="b-text"><h4>Salud</h4><p>Certificado EPS afiliación.</p></div></li>
+                        </ul>
+                    </div>
+                    <div class="form-side floating-card-form fade-in" style="animation-delay: 0.2s;">
+                        <form id="admission-form" class="modern-form">
+                            <h3>Formulario de Pre-inscripción</h3>
+                            <div class="form-group">
+                                <label for="fullname">Nombre completo</label>
+                                <input type="text" id="fullname" required placeholder="Ej: Juan Pérez">
+                            </div>
+                            <div class="form-group">
+                                <label for="cedula">Cédula</label>
+                                <input type="number" id="cedula" required placeholder="Número de identificación">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" required placeholder="correo@ejemplo.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="telefono">Teléfono</label>
+                                <input type="tel" id="telefono" required placeholder="+57 300 000 0000">
+                            </div>
+                            <div class="form-group">
+                                <label for="programa">Programa de Interés</label>
+                                <select id="programa" required>
+                                    <option value="">Selecciona un programa...</option>
+                                    <option value="software">Desarrollo de Software</option>
+                                    <option value="marketing">Marketing Digital</option>
+                                    <option value="electro">Electromecánica</option>
+                                </select>
+                            </div>
+                            <button type="submit" class="btn btn--primary w-100">Enviar Solicitud <i class="ph ph-paper-plane-tilt"></i></button>
+                            <div id="form-msg" class="msg-box hidden"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    
+    </main>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-col footer-brand">
+                <a href="../index.html" class="logo text-white">
+                    <div class="logo-icon"><i class="ph-fill ph-student"></i></div>
+                    <span class="logo-text"><span>CECO</span></span>
+                </a>
+                <p>Institución educativa técnica comprometida con el desarrollo social y productivo de Colombia mediante educación práctica de alta calidad.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="ph-fill ph-facebook-logo"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="ph-fill ph-instagram-logo"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="ph-fill ph-linkedin-logo"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="ph-fill ph-youtube-logo"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Programas</h4>
+                <ul>
+                    <li><a href="programas.html">Desarrollo de Software</a></li>
+                    <li><a href="programas.html">Marketing Digital</a></li>
+                    <li><a href="programas.html">Diseño Gráfico</a></li>
+                    <li><a href="programas.html">Mantenimiento Electromecánico</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>La Institución</h4>
+                <ul>
+                    <li><a href="../index.html">Nosotros</a></li>
+                    <li><a href="../index.html#beneficios">Beneficios</a></li>
+                    <li><a href="#">Campus Virtual</a></li>
+                    <li><a href="#">Proyección Laboral</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contacto</h4>
+                <ul class="contact-info">
+                    <li><i class="ph ph-map-pin"></i> Calle Falsa 123, Bogotá D.C.</li>
+                    <li><i class="ph ph-phone"></i> +57 (601) 123 4567</li>
+                    <li><i class="ph ph-envelope-simple"></i> admisiones@ceco.edu.co</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 CECO. Todos los derechos reservados.</p>
+                <div class="footer-legal">
+                    <a href="#">Términos y Condiciones</a>
+                    <a href="#">Política de Privacidad</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>
